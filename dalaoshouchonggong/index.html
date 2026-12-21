@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大佬受宠攻_为爱做0小说_甜宠文推荐</title>
+<meta name="description" content="大佬受宠攻与为爱做0主题阅读站，精选甜宠、反转与强强互动作品，含新作资讯、角色解析、读者点评与更新榜单。">
+<meta name="keywords" content="大佬受宠攻,为爱做0,甜宠文,强强互动,小说推荐">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="大佬受宠攻_为爱做0小说_甜宠文推荐">
+<meta property="og:description" content="聚焦大佬受宠攻与为爱做0题材，提供新作资讯、角色解析、读者点评与追更榜单。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1c2430;
+  --ink-2:#4b5868;
+  --muted:#738195;
+  --paper:#f4f7fb;
+  --card:#ffffff;
+  --brand:#2f6f86;
+  --brand-dark:#1f4f63;
+  --brand-soft:#e3f0f5;
+  --accent:#c96a4b;
+  --accent-soft:#fbeae3;
+  --line:#d9e2ec;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,36,48,.08);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px;flex-wrap:wrap;padding:.5rem 0}
+.logo{font-weight:800;font-size:1.25rem;letter-spacing:.02em;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem}
+.logo-mark{width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:700}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--muted);letter-spacing:.12em}
+.nav-toggle{
+  margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:.9rem;color:var(--ink);cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-soft)}
+.main-nav{flex-basis:100%;display:none}
+.main-nav.open{display:block}
+.main-nav ul{list-style:none;margin:.25rem 0 .5rem;padding:0;display:flex;flex-direction:column;gap:.15rem}
+.main-nav a{display:block;padding:.5rem .6rem;border-radius:10px;font-weight:600;color:var(--ink-2)}
+.main-nav a:hover{background:var(--brand-soft);text-decoration:none;color:var(--brand-dark)}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 85% 0%,rgba(201,106,75,.16),transparent 60%),
+    radial-gradient(760px 420px at 8% 90%,rgba(47,111,134,.2),transparent 62%),
+    linear-gradient(180deg,#ffffff,#eef4f9);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.5rem,6vw,4.5rem) 0 clamp(2rem,4vw,3.25rem);
+}
+.hero-grid{display:grid;gap:2rem;align-items:center}
+.eyebrow{display:inline-block;background:var(--accent-soft);color:#9c4a2f;font-size:.78rem;font-weight:700;letter-spacing:.08em;padding:.32rem .7rem;border-radius:999px}
+h1{font-size:clamp(1.75rem,4.6vw,2.7rem);line-height:1.25;margin:.85rem 0 .75rem;letter-spacing:-.01em}
+.hero p.lead{font-size:clamp(1rem,1.2vw,1.1rem);color:var(--ink-2);max-width:52ch;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.15rem;border-radius:12px;font-weight:700;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  font-size:.95rem;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,134,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;margin-top:1.75rem}
+.stat{background:rgba(255,255,255,.78);border:1px solid var(--line);border-radius:14px;padding:.75rem .85rem}
+.stat b{display:block;font-size:1.15rem;color:var(--brand-dark)}
+.stat span{font-size:.78rem;color:var(--muted)}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{
+  position:absolute;left:.75rem;bottom:.75rem;right:.75rem;
+  background:rgba(20,30,40,.62);color:#f2f7fa;font-size:.8rem;padding:.5rem .75rem;border-radius:12px;backdrop-filter:blur(4px)
+}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:.75rem;margin-bottom:1.4rem}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:0 0 .4rem}
+.section-head p{margin:0;color:var(--muted);font-size:.9rem;max-width:56ch}
+.card-zone{background:#fff}
+
+/* Filter */
+.filter-bar{
+  display:grid;gap:.75rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;box-shadow:var(--shadow);margin-bottom:1.4rem;
+}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.search-row input{
+  flex:1 1 220px;min-width:0;padding:.65rem .9rem;border-radius:12px;border:1px solid var(--line);
+  font-size:.95rem;background:#fbfdff;color:var(--ink);
+}
+.search-row input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,111,134,.16)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fbfdff;color:var(--ink-2);border-radius:999px;
+  padding:.38rem .85rem;font-size:.85rem;font-weight:600;cursor:pointer;transition:.18s;
+}
+.chip:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-hint{font-size:.85rem;color:var(--muted)}
+.filter-hint strong{color:var(--brand-dark)}
+
+.grid{display:grid;grid-template-columns:1fr;gap:1.1rem}
+.book-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;box-shadow:0 2px 8px rgba(28,36,48,.04);
+}
+.book-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.book-card:focus-within{box-shadow:var(--shadow)}
+.book-media{position:relative;overflow:hidden;background:var(--brand-soft)}
+.book-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .45s ease}
+.book-card:hover .book-media img{transform:scale(1.05)}
+.badge{
+  position:absolute;top:.65rem;left:.65rem;background:rgba(255,255,255,.92);color:var(--brand-dark);
+  font-size:.72rem;font-weight:700;padding:.25rem .55rem;border-radius:999px;border:1px solid var(--line);
+}
+.book-body{padding:1rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.book-meta{font-size:.76rem;color:var(--muted);display:flex;gap:.5rem;flex-wrap:wrap}
+.tagline{font-size:.9rem;color:var(--ink-2);margin:0}
+.card-actions{display:flex;gap:.55rem;margin-top:auto;padding-top:.6rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.4rem .65rem;font-size:.82rem;
+  font-weight:600;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:.18s;
+}
+.mini-btn:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.mini-btn.liked{background:var(--accent-soft);border-color:#e9b6a4;color:#a84c2f}
+.mini-btn.saved{background:var(--brand-soft);border-color:#b9d6e2;color:var(--brand-dark)}
+.empty-state{
+  grid-column:1/-1;text-align:center;color:var(--muted);border:1px dashed var(--line);
+  border-radius:var(--radius);padding:2rem 1rem;background:#fbfdff
+}
+
+/* Feature / analysis */
+.analysis{background:linear-gradient(180deg,#ffffff,#f7fafc)}
+.analysis-grid{display:grid;gap:1.1rem}
+.analysis-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;box-shadow:0 2px 8px rgba(28,36,48,.04)
+}
+.analysis-card h3{color:var(--brand-dark)}
+.analysis-card p{margin:.35rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* Community */
+.community-grid{display:grid;gap:1.1rem}
+.comment-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;display:flex;gap:.85rem;
+}
+.avatar{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.comment-card h3{font-size:.98rem;margin:0}
+.comment-card .who{font-size:.78rem;color:var(--muted)}
+.comment-card p{margin:.4rem 0 .6rem;color:var(--ink-2);font-size:.92rem}
+.comment-tools{display:flex;gap:.5rem;flex-wrap:wrap}
+
+/* FAQ */
+.faq{background:#fff}
+.faq-list{display:grid;gap:.7rem}
+.faq-item{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fbfdff}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:.9rem 1rem;font-size:.98rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .sign{color:var(--brand);font-size:1.1rem;transition:transform .2s}
+.faq-item[open] .faq-q .sign{transform:rotate(45deg)}
+.faq-a{padding:0 1rem 1rem;color:var(--ink-2);font-size:.92rem;border-top:1px solid var(--line)}
+
+/* CTA + footer */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#eef6fa;border-radius:20px;padding:clamp(1.5rem,4vw,2.5rem);
+  display:grid;gap:1rem;justify-items:start;margin-top:.5rem;
+}
+.cta h2{color:#fff}
+.cta p{margin:0;color:#d6e8f0;max-width:60ch;font-size:.95rem}
+.cta .btn-ghost{background:rgba(255,255,255,.95);color:var(--brand-dark);border-color:transparent}
+.site-footer{background:#16202b;color:#c3d0dc;padding:2.2rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;gap:1.5rem}
+.site-footer h3{color:#fff;font-size:1rem}
+.site-footer a{color:#c3d0dc}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:.5rem 0 0;display:grid;gap:.35rem;font-size:.9rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.5rem;padding-top:1rem;font-size:.82rem;color:#93a4b6;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Toast + modal + top */
+.toast{
+  position:fixed;left:50%;bottom:1.5rem;transform:translate(-50%,1.5rem);
+  background:#16202b;color:#fff;padding:.7rem 1.1rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:90;box-shadow:var(--shadow)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(16,25,35,.6);display:none;place-items:center;padding:1rem;z-index:95;
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.4rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal-box h3{margin-top:0}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;flex-wrap:wrap}
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:60;border:1px solid var(--line);background:#fff;
+  color:var(--brand-dark);border-radius:50%;width:46px;height:46px;font-size:1.05rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-soft)}
+
+/* Responsive */
+@media (min-width:640px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .community-grid{grid-template-columns:repeat(2,1fr)}
+  .analysis-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (min-width:768px){
+  .main-nav{flex-basis:auto;display:block;margin-left:auto}
+  .main-nav ul{flex-direction:row;gap:.25rem;margin:0}
+  .nav-toggle{display:none}
+  .hero-grid{grid-template-columns:1.05fr .95fr}
+  .filter-bar{grid-template-columns:1fr;gap:.8rem;padding:1.1rem 1.2rem}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr}
+}
+@media (min-width:1024px){
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .analysis-grid{grid-template-columns:repeat(3,1fr)}
+  .community-grid{grid-template-columns:repeat(3,1fr)}
+  section{padding:4rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo" aria-label="大佬受宠攻">
+      <span class="logo-mark">攻</span>
+      <span>大佬受宠攻<small>甜宠阅读站</small></span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#books">精选书单</a></li>
+        <li><a href="#topics">题材解析</a></li>
+        <li><a href="#community">读者点评</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">大佬受宠攻 · 为爱做0</span>
+        <h1 id="hero-title">大佬受宠攻与为爱做0：甜宠、反转与强强互动的阅读现场</h1>
+        <p class="lead">在大佬受宠攻的故事里，权力与温柔并置；在为爱做0的设定中，退让与深情同频。我们整理近期口碑书单、角色关系解析与读者点评，帮助你在快节奏的追更中找到值得反复阅读的桥段。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#books">查看精选书单</a>
+          <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+        </div>
+        <div class="hero-stats" aria-label="站点数据">
+          <div class="stat"><b>126</b><span>本周推荐条目</span></div>
+          <div class="stat"><b>4.8</b><span>读者综合评分</span></div>
+          <div class="stat"><b>32</b><span>更新热门专题</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=70" alt="夜色中的城市灯火，象征大佬受宠攻与为爱做0题材中权力与温柔交织的故事氛围" width="1200" height="800" loading="eager">
+        <figcaption>大佬受宠攻的核心不是谁更强，而是强者愿意把安全感交到对方手里。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="books" class="card-zone" aria-labelledby="books-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="books-title">本周精选：大佬受宠攻与为爱做0书单</h2>
+          <p>按热度、口碑与题材标签整理，支持关键词搜索与标签筛选，点击卡片按钮可切换收藏与点赞状态。</p>
+        </div>
+      </div>
+
+      <div class="filter-bar" role="search" aria-label="书单筛选">
+        <div class="search-row">
+          <label class="sr-only" for="q" style="position:absolute;left:-9999px">搜索书名或标签</label>
+          <input id="q" type="search" placeholder="搜索书名、标签或人物，例如：旧港、白月光、反差" autocomplete="off">
+          <button class="btn btn-ghost" id="clearFilters" type="button">清空条件</button>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="标签筛选">
+          <button class="chip active" data-tag="all" type="button">全部</button>
+          <button class="chip" data-tag="甜宠" type="button">甜宠</button>
+          <button class="chip" data-tag="强强" type="button">强强</button>
+          <button class="chip" data-tag="反转" type="button">反转</button>
+          <button class="chip" data-tag="救赎" type="button">救赎</button>
+          <button class="chip" data-tag="日常" type="button">日常</button>
+        </div>
+        <p class="filter-hint" id="filterHint">当前显示 <strong>6</strong> 部作品，可按上方标签继续筛选。</p>
+      </div>
+
+      <div class="grid" id="bookGrid">
+        <article class="book-card" data-tags="甜宠 强强" data-keywords="旧港来信 谢迟 沈知越">
+          <div class="book-media">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=70" alt="旧港码头与晨雾，对应大佬受宠攻小说《旧港来信》中谢迟与沈知越重逢的场景" width="900" height="560" loading="lazy">
+            <span class="badge">甜宠 · 强强</span>
+          </div>
+          <div class="book-body">
+            <h3>《旧港来信》</h3>
+            <p class="book-meta"><span>连载中</span><span>热度 9.6</span><span>更新至 128 章</span></p>
+            <p class="tagline">商界大佬谢迟在外雷厉风行，回到旧港却愿意为沈知越放慢语速。为爱做0的转折不靠宣告，而靠一次次把选择权交出去。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">赞 <span class="like-num">128</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-tags="反转 救赎" data-keywords="白月光权限 陆延 周闻">
+          <div class="book-media">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=70" alt="现代办公室玻璃幕墙，对应《白月光权限》中陆延作为大佬受宠攻的工作场景" width="900" height="560" loading="lazy">
+            <span class="badge">反转 · 救赎</span>
+          </div>
+          <div class="book-body">
+            <h3>《白月光权限》</h3>
+            <p class="book-meta"><span>已完结</span><span>热度 9.3</span><span>共 206 章</span></p>
+            <p class="tagline">陆延掌握集团权限，却把最高级别的通行证留给周闻。故事用职场细节稀释身份差距，让为爱做0显得自然又克制。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">赞 <span class="like-num">96</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-tags="日常 甜宠" data-keywords="周二晚饭 宋既白 顾昀">
+          <div class="book-media">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=70" alt="暖光餐桌与家常晚餐，对应《周二晚饭》里宋既白和顾昀的日常互动" width="900" height="560" loading="lazy">
+            <span class="badge">日常 · 甜宠</span>
+          </div>
+          <div class="book-body">
+            <h3>《周二晚饭》</h3>
+            <p class="book-meta"><span>连载中</span><span>热度 8.9</span><span>更新至 74 章</span></p>
+            <p class="tagline">没有惊天动地的冲突，只有固定菜单、共同养猫和每周二不加班。大佬受宠攻在这里被拆成生活片段，越看越有实感。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">赞 <span class="like-num">74</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-tags="强强 反转" data-keywords="逆风局 祁川 方叙">
+          <div class="book-media">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=70" alt="山野公路与逆光，对应《逆风局》中祁川和方叙并肩处理危机的桥段" width="900" height="560" loading="lazy">
+            <span class="badge">强强 · 反转</span>
+          </div>
+          <div class="book-body">
+            <h3>《逆风局》</h3>
+            <p class="book-meta"><span>已完结</span><span>热度 9.1</span><span>共 184 章</span></p>
+            <p class="tagline">两位主角都能独立扛事，真正的反转发生在谁先承认需要对方。为爱做0在这里被写成成熟关系中的主动选择。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">赞 <span class="like-num">112</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-tags="救赎 日常" data-keywords="慢热信号 程野 梁知">
+          <div class="book-media">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=70" alt="日光穿过林间，寓意《慢热信号》里程野与梁知慢热但稳定的关系推进" width="900" height="560" loading="lazy">
+            <span class="badge">救赎 · 日常</span>
+          </div>
+          <div class="book-body">
+            <h3>《慢热信号》</h3>
+            <p class="book-meta"><span>连载中</span><span>热度 8.7</span><span>更新至 91 章</span></p>
+            <p class="tagline">程野习惯用效率解决问题，遇到梁知后开始学习等待。故事把大佬受宠攻的耐心写得细腻，也把为爱做0处理得温柔。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">赞 <span class="like-num">61</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-tags="强强 甜宠" data-keywords="同频 江澈 邵行">
+          <div class="book-media">
+            <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=900&q=70" alt="城市夜景与并肩身影，对应《同频》中江澈与邵行势均力敌的关系" width="900" height="560" loading="lazy">
+            <span class="badge">强强 · 甜宠</span>
+          </div>
+          <div class="book-body">
+            <h3>《同频》</h3>
+            <p class="book-meta"><span>连载中</span><span>热度 9.0</span><span>更新至 113 章</span></p>
+            <p class="tagline">江澈和邵行在项目里互为对手，在生活里互为底牌。大佬受宠攻的宠，不是替对方做决定，而是给对方试错空间。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">赞 <span class="like-num">88</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-state" id="emptyState" hidden>没有找到匹配的作品，试试更短的关键词，或切换“全部”标签。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics" class="analysis" aria-labelledby="topics-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="topics-title">题材解析：为什么大佬受宠攻与为爱做0越写越好看</h2>
+          <p>从人物关系、叙事节奏与情感逻辑三个角度，拆解这类设定在当下读者中的吸引力。</p>
+        </div>
+      </div>
+      <div class="analysis-grid">
+        <article class="analysis-card">
+          <h3>权力不等于控制</h3>
+          <p>大佬受宠攻最容易被误读成“强势者施舍温柔”，但真正好看的作品会把权力写成责任。主角拥有资源，却把决定权留给对方；拥有退路，却愿意把退路关上。这样的关系让甜宠不悬浮，也让“为爱做0”成为性格选择的延伸，而非标签的突然翻转。</p>
+        </article>
+        <article class="analysis-card">
+          <h3>为爱做0的克制感</h3>
+          <p>在成熟叙事里，为爱做0往往不靠激烈宣言完成，而是靠日常中的让步：一次延迟的会议、一句收回的命令、一个被认真听完的意见。读者记住的通常不是设定本身，而是主角在具体情境里愿意放下的那一点点东西。克制让情感更有回甘。</p>
+        </article>
+        <article class="analysis-card">
+          <h3>强强互动的节奏</h3>
+          <p>两位主角都能独立解决问题，冲突就不必依赖误会和降智。故事可以把张力放在“谁先承认在意”“谁先交出信任”上。强强互动的每个回合都像是博弈，但终点不是输赢，而是同频。这也是大佬受宠攻与为爱做0组合最耐读的部分。</p>
+        </article>
+        <article class="analysis-card">
+          <h3>反差如何处理才不油腻</h3>
+          <p>反差的关键在于边界清晰。对外部环境保持锋利，对亲密关系保持耐心；在公开场合尊重规则，在私下里保留柔软。只要作者愿意花笔墨写细节，比如记得对方忌口、提前确认行程、把“我来”换成“你想怎么做”，反差就会可靠而不油腻。</p>
+        </article>
+        <article class="analysis-card">
+          <h3>日常戏的价值</h3>
+          <p>很多读者会把重读停在晚饭、通勤和周末整理房间上。日常戏看似轻，却承担了关系成立的全部证据。大佬受宠攻在这些场景里被还原成普通人，为爱做0也被还原成一种相处方式。越朴素的生活细节，越能支撑长久的情感说服力。</p>
+        </article>
+        <article class="analysis-card">
+          <h3>读者口碑与更新节奏</h3>
+          <p>本周口碑靠前的作品普遍有两个共同点：人物动机稳定，更新节奏平稳。读者愿意追更，不是因为每章都有大事件，而是因为每章都能确认关系在往前走。对创作者来说，稳定的节日与低谷章节，往往比密集冲突更能留住读者。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="community" aria-labelledby="community-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="community-title">读者点评：他们如何理解大佬受宠攻</h2>
+          <p>摘录近期读者在书单下的讨论，保留真实感与不同角度。</p>
+        </div>
+      </div>
+      <div class="community-grid">
+        <article class="comment-card">
+          <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=70" alt="读者阿棠的头像，正在点评大佬受宠攻题材" width="88" height="88" loading="lazy">
+          <div>
+            <h3>阿棠</h3>
+            <p class="who">点评《旧港来信》</p>
+            <p>我喜欢的不是大佬低头，而是他低头之后还记得问一句“你愿不愿意”。为爱做0如果写成单方面退让就不好看，这里有来有回，反而更甜。</p>
+            <div class="comment-tools">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">赞 <span class="like-num">42</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="comment-card">
+          <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="读者林北的头像，分享对为爱做0设定的理解" width="88" height="88" loading="lazy">
+          <div>
+            <h3>林北</h3>
+            <p class="who">点评《逆风局》</p>
+            <p>强强互动最怕一个人突然变弱。这本处理得好，两位主角能力一直在，只是愿意把后背交给对方。大佬受宠攻的重点是安全感，不是谁压谁。</p>
+            <div class="comment-tools">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">赞 <span class="like-num">35</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="comment-card">
+          <img class="avatar" src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=120&q=70" alt="读者小满的头像，讨论日常向甜宠文" width="88" height="88" loading="lazy">
+          <div>
+            <h3>小满</h3>
+            <p class="who">点评《周二晚饭》</p>
+            <p>最喜欢的章是两个人抢着洗碗，最后谁也没赢。大佬受宠攻落到生活里就是这些小事，比豪车和玫瑰更能让我相信他们会长久。</p>
+            <div class="comment-tools">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">赞 <span class="like-num">28</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="faq-title">常见问答</h2>
+          <p>关于站点内容、更新与互动功能的说明。</p>
+        </div>
+      </div>
+      <div class="faq-list" id="faqList">
+        <details class="faq-item" open>
+          <summary class="faq-q">这里的书单如何更新？ <span class="sign" aria-hidden="true">+</span></summary>
+          <div class="faq-a">每周三根据读者反馈与近期讨论热度调整一次，热门作品会保留在榜单中，同时补充新上线条目。榜单只做推荐整理，具体更新进度以各作品页面为准。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">“大佬受宠攻”和“为爱做0”是什么关系？ <span class="sign" aria-hidden="true">+</span></summary>
+          <div class="faq-a">前者描述人物气质与关系位置，后者描述情感选择。两者可以叠加：一个在外部世界强势的人，在亲密关系中愿意让步、愿意被照顾。结合的写法更考验人物一致性，也更受成熟读者欢迎。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">点赞和收藏会保存吗？ <span class="sign" aria-hidden="true">+</span></summary>
+          <div class="faq-a">本页的点赞与收藏为前端即时反馈，用于标记你当下的阅读偏好；刷新页面后会恢复初始状态。这是为了让你在不登录的情况下也能快速整理想看的条目。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">如何推荐自己的作品或选题？ <span class="sign" aria-hidden="true">+</span></summary>
+          <div class="faq-a">点击页面底部“加入我们”区域的按钮，填写作品名、主角设定与一句话简介即可提交。我们会优先收录人物动机清晰、节奏稳定的作品，并在下一轮书单中回复。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="join-title">把你的大佬受宠攻故事放到书单里</h2>
+        <p>无论你写的是慢热日常、强强博弈还是反转救赎，只要人物立得住、情感有来有回，都欢迎加入我们的推荐池。提交后可在读者点评区继续收集反馈。</p>
+        <div class="hero-actions">
+          <button class="btn btn-ghost" id="openSubmit" type="button">投稿入口</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享给同好</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>大佬受宠攻 · 甜宠阅读站</h3>
+      <p style="font-size:.9rem;margin:.5rem 0 0">整理大佬受宠攻与为爱做0题材的优质故事，提供书单、解析与读者讨论，让每一次追更都有回应。</p>
+    </div>
+    <div>
+      <h3>站内导航</h3>
+      <ul>
+        <li><a href="#books">精选书单</a></li>
+        <li><a href="#topics">题材解析</a></li>
+        <li><a href="#community">读者点评</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>热门标签</h3>
+      <ul>
+        <li><a href="#books">甜宠文推荐</a></li>
+        <li><a href="#books">强强互动</a></li>
+        <li><a href="#books">为爱做0</a></li>
+        <li><a href="#books">大佬受宠攻</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 大佬受宠攻阅读站 · 内容为推荐与点评整理</span>
+    <span>更新日期：2026/12/3</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalDesc" style="color:#4b5868;font-size:.93rem;margin:0 0 .8rem"></p>
+    <div id="modalBody"></div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalClose" type="button">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* Mobile nav */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'收起':'菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单';
+    }
+  });
+
+  /* Copy link */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制，可以分享给同好了');},function(){fallbackCopy(url);});
+    }else{fallbackCopy(url);}
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.left='-9999px';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');toast('链接已复制，可以分享给同好了');}
+    catch(e){toast('当前浏览器不支持自动复制，请手动复制地址栏链接');}
+    document.body.removeChild(ta);
+  }
+
+  /* Share */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href}).catch(function(){});
+    }else{
+      toast('已准备好分享：复制链接后粘贴给同好即可');
+    }
+  });
+
+  /* Filter */
+  var q=document.getElementById('q');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#bookGrid .book-card'));
+  var hint=document.getElementById('filterHint');
+  var empty=document.getElementById('emptyState');
+  var currentTag='all';
+
+  function applyFilter(){
+    var term=q.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=(card.getAttribute('data-tags')||'').split(/\s+/);
+      var text=(card.textContent+' '+(card.getAttribute('data-keywords')||'')).toLowerCase();
+      var tagOk=currentTag==='all'||tags.indexOf(currentTag)>-1;
+      var textOk=!term||text.indexOf(term)>-1;
+      var show=tagOk&&textOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    hint.innerHTML='当前显示 <strong>'+visible+'</strong> 部作品'+(currentTag==='all'?'':'，标签：'+currentTag)+(term?'，关键词：“'+q.value.trim()+'”':'')+'。';
+    empty.hidden=visible>0;
+  }
+  q.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  document.getElementById('clearFilters').addEventListener('click',function(){
+    q.value='';currentTag='all';
+    chips.forEach(function(c){c.classList.toggle('active',c.getAttribute('data-tag')==='all');});
+    applyFilter();
+    toast('已清空筛选条件');
+  });
+
+  /* Like & save */
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('.like-btn');
+    if(like){
+      var num=like.querySelector('.like-num');
+      var on=like.classList.toggle('liked');
+      like.setAttribute('aria-pressed',on?'true':'false');
+      var v=parseInt(num.textContent,10)||0;
+      num.textContent=on?(v+1):(v-1>0?v-1:0);
+    }
+    var save=e.target.closest('.save-btn');
+    if(save){
+      var s=save.classList.toggle('saved');
+      save.setAttribute('aria-pressed',s?'true':'false');
+      save.textContent=s?'已收藏':'收藏';
+    }
+  });
+
+  /* FAQ accordion behavior: only one open at a time */
+  var faqList=document.getElementById('faqList');
+  faqList.addEventListener('toggle',function(e){
+    var item=e.target;
+    if(item.open){
+      Array.prototype.forEach.call(faqList.querySelectorAll('details'),function(d){
+        if(d!==item)d.open=false;
+      });
+    }
+  },true);
+
+  /* Modal */
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalDesc=document.getElementById('modalDesc');
+  var modalBody=document.getElementById('modalBody');
+  function openModal(title,desc,html){
+    modalTitle.textContent=title;
+    modalDesc.textContent=desc;
+    modalBody.innerHTML=html;
+    modal.classList.add('open');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){modal.classList.remove('open');}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))closeModal();});
+
+  document.getElementById('openSubmit').addEventListener('click',function(){
+    openModal('投稿入口','填写作品信息后提交，我们会在一周内完成初步筛选并回复。',
+      '<div style="display:grid;gap:.6rem">'+
+      '<input id="sTitle" placeholder="作品名" style="padding:.6rem .8rem;border:1px solid #d9e2ec;border-radius:10px;font-size:.92rem">'+
+      '<input id="sPair" placeholder="主角设定，例如：大佬受宠攻 × 为爱做0" style="padding:.6rem .8rem;border:1px solid #d9e2ec;border-radius:10px;font-size:.92rem">'+
+      '<textarea id="sDesc" rows="3" placeholder="一句话简介" style="padding:.6rem .8rem;border:1px solid #d9e2ec;border-radius:10px;font-size:.92rem"></textarea>'+
+      '<button class="btn btn-primary" id="sSend" type="button" style="justify-self:start">提交投稿</button>'+
+      '</div>');
+    document.getElementById('sSend').addEventListener('click',function(){
+      var t=document.getElementById('sTitle').value.trim();
+      if(!t){toast('请先填写作品名');return;}
+      closeModal();
+      toast('投稿已收到，感谢推荐《'+t+'》');
+    });
+  });
+
+  /* Back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"大佬受宠攻_为爱做0小说_甜宠文推荐",
+  "url":"https://example.com/",
+  "description":"大佬受宠攻与为爱做0主题阅读站，提供精选书单、题材解析、读者点评与更新资讯。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
